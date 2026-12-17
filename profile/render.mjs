@@ -663,14 +663,14 @@ async function renderStreak(data, mode, theme) {
     },
     {
       title: 'CURRENT STREAK',
-      value: `${streakInfo.current.len} days`,
+      value: `${streakInfo.current.len} ${streakInfo.current.len === 1 ? "day" : "days"}`,
       dates: streakInfo.current.start
         ? `${streakInfo.current.start} → ${streakInfo.current.end}`
         : 'No active streak'
     },
     {
       title: 'LONGEST STREAK',
-      value: `${streakInfo.longest.len} days`,
+      value: `${streakInfo.longest.len} ${streakInfo.longest.len === 1 ? "day" : "days"}`,
       dates: streakInfo.longest.start
         ? `${streakInfo.longest.start} → ${streakInfo.longest.end}`
         : 'No streak yet'

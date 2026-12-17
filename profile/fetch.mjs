@@ -24,6 +24,7 @@ const GRAPHQL_QUERY = `
       contributionsCollection {
         totalCommitContributions
         restrictedContributionsCount
+        contributionYears
         contributionCalendar {
           totalContributions
           weeks {
@@ -60,6 +61,30 @@ const GRAPHQL_QUERY = `
   }
 `;
 
+// The main query only covers the last 12 months. Sum commits over every contribution year
+// so the stats card shows all-time commits instead of just this year's.
+async function fetchAllTimeCommits(graphql, username, years) {
+  let total = 0;
+  for (const year of years) {
+    const from = new Date(Date.UTC(year, 0, 1)).toISOString();
+    const to = new Date(Date.UTC(year, 11, 31, 23, 59, 59)).toISOString();
+    const data = await graphql(
+      `query($login: String!, $from: DateTime!, $to: DateTime!) {
+        user(login: $login) {
+          contributionsCollection(from: $from, to: $to) {
+            totalCommitContributions
+            restrictedContributionsCount
+          }
+        }
+      }`,
+      { login: username, from, to }
+    );
+    const c = data.user?.contributionsCollection;
+    total += (c?.totalCommitContributions ?? 0) + (c?.restrictedContributionsCount ?? 0);
+  }
+  return total;
+}
+
 async function main() {
   const token = process.env.GITHUB_TOKEN?.trim();
   if (!token) {
@@ -75,30 +100,28 @@ async function main() {
     throw new Error('Missing "username" in profile/config.json');
   }
 
-  const response = await fetch('https://api.github.com/graphql', {
-    method: 'POST',
-    headers: {
-      Authorization: `bearer ${token}`,
-      'Content-Type': 'application/json',
-      'User-Agent': 'profile-cards-fetcher'
-    },
-    body: JSON.stringify({
-      query: GRAPHQL_QUERY,
-      variables: { login: username }
-    })
-  });
+  const graphql = async (query, variables) => {
+    const response = await fetch('https://api.github.com/graphql', {
+      method: 'POST',
+      headers: {
+        Authorization: `bearer ${token}`,
+        'Content-Type': 'application/json',
+        'User-Agent': 'profile-cards-fetcher'
+      },
+      body: JSON.stringify({ query, variables })
+    });
+    if (!response.ok) {
+      const body = await response.text();
+      throw new Error(`GitHub GraphQL API failed (${response.status}): ${body}`);
+    }
+    const payload = await response.json();
+    if (payload.errors?.length) {
+      throw new Error(`GitHub GraphQL errors: ${JSON.stringify(payload.errors)}`);
+    }
+    return payload.data;
+  };
 
-  if (!response.ok) {
-    const body = await response.text();
-    throw new Error(`GitHub GraphQL API failed (${response.status}): ${body}`);
-  }
-
-  const payload = await response.json();
-  if (payload.errors?.length) {
-    throw new Error(`GitHub GraphQL errors: ${JSON.stringify(payload.errors)}`);
-  }
-
-  const user = payload.data?.user;
+  const user = (await graphql(GRAPHQL_QUERY, { login: username }))?.user;
   if (!user) {
     throw new Error(`GitHub user "${username}" not found.`);
   }
@@ -133,9 +156,11 @@ async function main() {
     weeks: []
   };
 
-  const commits =
-    (user.contributionsCollection?.totalCommitContributions ?? 0) +
-    (user.contributionsCollection?.restrictedContributionsCount ?? 0);
+  const commits = await fetchAllTimeCommits(
+    graphql,
+    user.login,
+    user.contributionsCollection?.contributionYears ?? []
+  );
 
   const result = {
     fetchedAt: new Date().toISOString(),
