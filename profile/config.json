@@ -1,0 +1,139 @@
+{
+  "username": "YashasviRasmit",
+  "headerName": "YASHASVI",
+  "role": "B.Tech CSE @ Bennett University · AI engineer building RAG pipelines & full-stack apps",
+  "location": "Greater Noida, India",
+  "photo": "profile/photo.jpg",
+  "about": [
+    {
+      "date": "Now",
+      "message": "Deputy Minister, SCSET Student Cabinet — ran the Global AI Summit"
+    },
+    {
+      "date": "Sep 2026",
+      "message": "Intern @ Inceptua — ed-tech AI chatbot + MyPress360 site in Next.js"
+    },
+    {
+      "date": "2026",
+      "message": "Shipped One Door for Everything — hybrid RAG, 92.3% citation accuracy"
+    },
+    {
+      "date": "2025",
+      "message": "Started B.Tech CSE at Bennett — conducted MS Innovate Hackathon (4,000+)"
+    }
+  ],
+  "stack": [
+    "Python",
+    "Java",
+    "C++",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Express",
+    "FastAPI",
+    "LangChain",
+    "scikit-learn",
+    "Pandas",
+    "MongoDB",
+    "MySQL",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "One Door for Everything",
+      "url": "https://github.com/YashasviRasmit/one-door-for-everything",
+      "description": "RAG assistant over 112 university docs — ChromaDB + BM25 hybrid search, 92.3% citation accuracy.",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "LangChain",
+        "React"
+      ]
+    },
+    {
+      "name": "BUPYQS",
+      "url": "https://bupyqs.vercel.app",
+      "description": "Past papers portal for Bennett — 73 papers by year, semester & subject, with PDF viewer and search.",
+      "language": "JavaScript",
+      "tags": [
+        "HTML/CSS",
+        "Vercel",
+        "Analytics"
+      ]
+    },
+    {
+      "name": "Bunayi Baby",
+      "url": "https://github.com/YashasviRasmit/bunayi-baby",
+      "description": "Crochet e-commerce store — Razorpay HMAC + webhooks, Google Sign-In, TOTP 2FA admin, 63 CI tests.",
+      "language": "JavaScript",
+      "tags": [
+        "Node.js",
+        "SQLite",
+        "Razorpay"
+      ]
+    },
+    {
+      "name": "Cloud Server Autoscaling",
+      "url": "https://github.com/YashasviRasmit/rl-cloud-autoscaler",
+      "description": "DQN agent that beat a tuned threshold autoscaler by 6.4% on 20 held-out days, across 5 seeds.",
+      "language": "Python",
+      "tags": [
+        "DQN",
+        "Gymnasium",
+        "RL"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "url": "https://yashasvirasmit.vercel.app",
+      "icon": "portfolio"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/yashasvi-rasmit-5683b629a",
+      "icon": "linkedin"
+    },
+    {
+      "label": "LeetCode",
+      "url": "https://leetcode.com/u/yashu_rasmit/",
+      "icon": "leetcode"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:yashasvirasmit@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}

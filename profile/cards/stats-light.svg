@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="340" viewBox="0 0 630 340" role="img" aria-label="GitHub Stats">
+  <title>GitHub Stats</title>
+  <style><![CDATA[
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAf4ABAAAAAAD3wAAAecAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVF4AgRwRCAqRTI45Cz4AATYCJAN4BCAFhD4HIAwHG5EME+5wQ1NoCtl/tWDqcK3mMB8MKbLj7FZsjkFIPg6YV41tUAgaHP9IWcPUseyJn/WSQnBnhCSz8MivlS/5s/CTpSOeKwBrdoesxKwrsqzQhK6OWFd4oB/ZtH/MxCpGxSAJtL6VMWejlDq7uy+uysO381VBRBF0AxwHlA98IiOJphMY4e//ssbCqmd+z/WKn8wclwzaNf/5kf/ar9X/TixZKOahMySGloj7z5dlUfOQKd3UoqXLhEbXYewCtPhQZ0ltYp8ZMULV7pkgoASYqoSo4BqTURpNKc06USow3YehjmB8EaokgP8AEM0ORMnWQ0vdZTtoAHKKsSFqBpj2BjVlbZ/ZClWGRHgBXGSyPLWnY6Ykj1Hn5aD3lA3AsbORTLAmVKqITgHFikcHAM9J7Vr+/AOYfYo+hXp+gXZ9C0iVE7b9KWhWClYouQrFXSjgr5ljUFXEKh0qBEJTjQVtAdNEzkO3HzWRCSCv8wsNxETOsjLH77NXk1IVKQsbF06EYIkqR7PNDnYNQMpmxmQYQkJRuj3s9F3YFz73sQfc63a3udoVLnWJi11EAnFCUCOBqqQXHJh/FdAPwgbtaXUKoml3bkE916hA0eFLigjIyUHax9gUY7qiVCrHalxfbOzxTrM1jZX2SuvGpsaer6HkaVe3ON+sT9uIDU36yK1svYzUc36KZHh/UF5wu5SN+ClJPc3Eazh/Mj9KqOvTN0Sx7SudBJoRw/6+2xAuJjF0355z9eCJBVMXz5mUscRx7nSaahpiz5fsoXGbiD2piF7mpGgbvmuEhYhLOhwgEr1z2JbbPvveK5okW8clEcMn9+HuBT8X1W3a5VATa7shI+kVnTzkZkkgiZQwrx59/h6TwjQPZRcPJmXNRCHeXv80ydt8zSVItVBvdrJ2RhidwZ3LWmLGYQr0F+RARreTKWttmFEFjvOHqH2z0xq97fUb271xpF424Pn9dnMYZYzfw638Ml+CiUeGSqZZccpJEVwdl86qlWpKeYHRcqMnXeqLZU4yq9KMIRl14tBx1ZGzHeWPlqTMgytDjr2yrtHRR1H1V9TR3JsmMlKt/B2Tx90EIhfv2PbfwjSD9d4397znzXXTg++mGXD9Hc4P/m8e7uujL/4fyG89n90hs2adjsQnhcYTFg3GJS9jW1fM3KHCPmyYeHzhKLvP3G4e4rfbsd+zO5giSVnoJI4SWh67IUSx2mQsMYh4vQQzMYaAyUSEkZAtqVgVgWO47FPE765RLi+/Jbm+ckl1PuErATTxVMep4mHezLDx1td8hnYoBDtSfBX+RP2+J3qDYT8TDHlPvPHhj7BK22U2Gtdw6xns5tH2XR2HH+High4vF3AdAaYYzpuca/WSM8pybNDv1BvxPemBaIewJeKllxUzTu28CauSA/m8HuS0Gkz42cxguCOxLepzrmUt8P+JxK/EJ44EXcxv2UFtkVp8noDf5w34/GtIb24Pf8fRzGp8NrOydJXT9pjLgqeIVBXceWFF2aYu7rWqNX53YCPgCKJ51jp3hcGiM34CuohTNjrJnoZomQXj/SuUkbpsx5j3078sSVX8LsIkGccowPhxAPeXw7D48EFXiWWvPBCBTCRIy+vG8hmjhWMunZk0js/Qrll00cLFI4/29X4yckn44tFP+vpugYWgKxClCuAkjiKy0OEn4wNC9XDCizE6CZVEr4cAgjcG6ze/JWktbawY5hfSW5ULWf26YHFxCxGmrY3a54I9fncjDp2GgLHbiQPMaYxPw/YTq1p7H1qLS/GV/FZ5WOrGDO9xowBKQk/BJY40xqQNrJ+xe8ZGv3gtUivUz4WDUVlITiSUyHnS2n/TE7ZPJ0b2vyxSu1ovxMLx1HIaiqG5WIA7Wzz7bOnsd8R3ONZ3mggzUdlxBzUpJRmWd7oQz9gV1Z13AF3k0rQ9hRGxKyie41VrpBCE7an6JO4Lx/3IH+5u0cD7XS/V1wu9aW/dFEyIj/kfPTl7yV57H3GRCEORpJvRDJKf5/0MF/LQdr8cE5NuuX5KPFh66J7a7K47pmjWIWdoxpc02le8OCjHx1LGW0zctPlzh+ML85SROzhlSIyFkmRtt2I24Q8ydp0hcIliTEyE1liXZX5dx7IZ9f/rYkOr4pRiPFjPzziCLOiOD8/3D4jDw+JA/zyUrIJGIE9P9b4smgEMA+j60mpgZN/orrIz9dtfqTT6fi2G0i8A+PbSZWed53vrhZ/+dP+v09XSjyiaKwACixF0hR5E//V1Pknj3iOWMLZmkPmrIIPG34AwdaoBhqUOAIQuAWzfX1KlwpkG718pAwDfEdDrRIpuk0/T4QIF7iSB1Ag85gfoRLd3dKripS444CRdYoO8LqdTXJu3zoiNQElrv4QiQqpXfPvINWrAgO1to9pOxC5UW2kyVuRoCop2EZWzC2InKs12djZre9vZnoEop2BXW6l2sixnJzvTsM8aYmVkZWExDxuK/Rlqb4C9fKQIL3vHp+4zYi6X7mBPO+XRkVZiFglDFg+Q60GaEwQ7dbz5TDKmCdiuHRePZCclMkWJON5hk+BhikkFGlp1V2lGmXIfysQwXFN+s6aVOin/h1VgovJ9sRuSAwAA') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAfUABAAAAAAD1AAAAd3AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVEwAgRwRCAqRTI4GCz4AATYCJAN4BCAFhCYHIAwHGzQMUVSROsi+OLDB/RRFWEQNoTUuivGMzQs2Cu2AY75DhgHuBlHZzJ7de5Vu9xHQCJIJ4JQ9pCYOUgDMEEJHzpzRUJ79T1dQnZlUSApgldem0oLpl3QVdKNP3/1f6N84/2EBxh3meQLcouxdfNf/fr9W39n1tog1l5IYWiJ+sTcXVQuNoXRoYjp9OyERKp0U6YHKpW71VBRLi8XsHnziWNmIggDhIKrCQYjk0YUHi9ioLOIZhBUEhvTHsPoNNh9owgH4/z+AIKQegprzp9ZR2wXQAcgMj3UKtChBphkMlHXFWA40GZKEBdxfePhQEoydHDWr5nHCQA0vdQAwHl8BZAHARAOAApcxpXDiuF4AOEc2O/qff2+gvadwsgHr7PePAKpQfQpkU48Ea1NAfMzyx+xMprZZAH6ayWN1Xr1HHbpKSXQIUnOrT90CKA3qFzBIu5FUCaNIg0Am760lkmyEQCSQmHHhh4ImTZ4SO/ejLBuByEOL0e5xFan8FP//+OkbX3jaEx7yoPvc7Q63u82tCWMyQf4jCsqM0c4K91EvQQ8ByVCVkRR0pYHSl7z/XMxgVAha8HIQvxvnNmfnt7VFuFFumb8lNsOmGlMcG5kcmVgRF4ubw212Wnr5sYV2vgmYGXNt4MJLPfYm3YbZkYt33hh5+rYxAkTgltAyWjxy8fB7Jzr036uVvMWc9xoeKG/23MrPW9QiRizinWyYVVZbx2iDDUEBRiIgvCt5pVE6mM5oGjPbzEEKiLpc693T4tgYKNLFJ83MehW80DBTS/Im2+eOvCENOUDkufTMHDZosVZCrcxLNtr3QRkxZd6bwMgXMcMar16STUoJZ+if0+ybN3Pl+goIXoZStGKLQ6/dlNfa5DlNZXSImGE8i0MJJA/cIs1auTdnusB7WbC9GX5SYmYSVTBZa3e6YSluAzPtcWENR2bYe2O2xSekyRm3imwTIXmmaCNWLBajPGi5T17aKnme7bFmKKAWzVS34LCVkCtqDZ6+D20zJGgdK+XvxGbKezQwGC4RzJALYoslUA3B4M1U6w+NAo/V3ipTtpwx45LHm2sD7ZDHPp6/9tErog9WvyOd6FBZOhc1KWc6ctJdMPHTjzV7lwVr2KMtRUKne1qxYLI3pWrpWgozl5Jp8fcQ/ixO03HsdB7vNCwO+K4hhSSbhIqUbKSQwZhA0g2yimgId6Aa7kKYgFWtlEogJbb3/iS0HOf+epCQbiYQsH9i5p+fZz5ltM9rQWTDZf9dVrh9EJn/kz/MObE8riMVdFZs3h06Zxf9CNEPaBfYPn1jzuDyTcJkyn94MTy/Oh2euTiDPwLRo3gGcF1rXihb7WC4GkwieoYzf+eBd8Dfv1p2q8TRhNCQOcqB6H52CQrXVhZOzwQGA/3RklclX89C8NOKp7b/2X4qAdhudn+bbqk2oxZMaEbN1RZ6bxv87M6kwjZ3Nhg7h7+k4C57HYdN9oPoBr0dD+wcbPbJlGHj9BpO4GzyrIXP5hZtgOMakrhkU3uuVrKZxA36xJGbYt5F2aF4RZE9ajcc+np1E9JVkYiR9n/OYsKWp8m7ypP331sBqDBh6WfxmpY5AqPSNfNMeUM2lFu1txVuHK0ODlwwdmPkxjFmcDCftYIyvyFxv4POJiSbCU6nTu05jM7OYcSos3EaE+7gZ9+3Xhc/PUyPPf4P4zt6Y+XNKzScdTeU6Po/i3x8vPbUE/F+QRCdi4ICfgieC0NgvXA3PekMO8OOMJ2nlk6bxNMCoRkPgQG/ev4iMkwyw78scHjvTY6ffDvZvNYWNFvsSR+9sJp31+qY+ftmF9iFibERv6GZal+1WV25UAakJoeC9q4ryldcV73uvfJ7XQheWQZsN723TQcYPy4R8E24nwnQB9uA7RqHSBQhIySUw2jS2/GGLPoMk2GfoV1f+Mq4fmICrtyCA9+GJ/998oLT79q/PHdNAcy5xhSUrmmqwjMR2hNIhbvIU7758uHs1eU3Hl/KMWVKquFFTkPAdk1p94YVhHnNNFXEBOfMLbt4PGp59hp+AXPM6Nc1q9VMLoNe5M7eqNkVkZOGkEqC++N8vf4EX+SXqPVB8tw9sfqGWe5LoCy08OD09IML2y8DVUgn4CMj9iDk/h5McKlKrWHGujeq0flf8d+NTsXvplr9E+DzqzuvxYd9evv3P9tNqmjt918iJQBK5zsiW80SON49+we3JVOFQGSNWditJrKzFAwbpBk8NiTpBpa+zkAk7FgHCTas0MELOTTfCQCfECCTS/BzCR8k0tBLLMPLRHFc4BY/UJiQzvNhCj+3wjSNnBnmUMhmWBipGEJ95DMTRyCcxGU+FzkSxbKazxlNCzCNInkoCpjZhiJHmhhBaNIkSbGNBZptCCpQpCmwhZ0iBYpwISiSI04AmgpbpFHLFBi89UZChIZZU8g2NV2Vy9GmCeQBdTxv95yMO0scULkWGRgJ1iVT+AjQCwBY4qKCeEZMMdMSLTuYp0iqKNGSy5JtSidjZfDhkyQt7LvDCXjE7u9a/ADr5V9j3TK1jIH/aTBSE3pfE103AAAA') format('woff2');
+}
+* {
+  box-sizing: border-box;
+}
+text {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+    @keyframes dropBlock {
+      0%, 2% { opacity: 0; transform: translateY(-24px); }
+      10%, 88% { opacity: 1; transform: translateY(0); }
+      95%, 100% { opacity: 0; transform: translateY(8px); }
+    }
+    @keyframes popNum {
+      0%, 4% { opacity: 0; transform: translateY(-8px); }
+      14%, 88% { opacity: 1; transform: translateY(0); }
+      95%, 100% { opacity: 0; }
+    }
+    .drop-block {
+      animation: dropBlock 11s cubic-bezier(0.2, 0.8, 0.2, 1) infinite backwards;
+    }
+    .tower-num {
+      animation: popNum 11s ease-out infinite backwards;
+    }
+  
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}
+
+  ]]></style>
+  <rect x="1" y="1" width="628" height="338" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+  
+    <g transform="translate(32, 24)">
+      <rect x="0" y="2" width="12" height="12" rx="2.5" fill="#9A0B10"/>
+      <text x="22" y="13" font-size="14" font-weight="700" fill="#1E0B0C">GITHUB STATS</text>
+    </g>
+    
+    <line x1="32" y1="286" x2="598" y2="286" stroke="#EAD3CC" stroke-width="1"/>
+    <rect class="drop-block" x="62" y="266" width="58" height="12" rx="3" fill="#F7C6BF" style="animation-delay:0ms"/>
+<rect class="drop-block" x="62" y="250" width="58" height="12" rx="3" fill="#F7C6BF" style="animation-delay:65ms"/>
+<rect class="drop-block" x="62" y="234" width="58" height="12" rx="3" fill="#F7C6BF" style="animation-delay:130ms"/>
+<rect class="drop-block" x="62" y="218" width="58" height="12" rx="3" fill="#F08A80" style="animation-delay:195ms"/>
+<rect class="drop-block" x="62" y="202" width="58" height="12" rx="3" fill="#F08A80" style="animation-delay:260ms"/>
+<rect class="drop-block" x="62" y="186" width="58" height="12" rx="3" fill="#F08A80" style="animation-delay:325ms"/>
+<text class="tower-num" x="91" y="174" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:470ms">80</text>
+<text x="91" y="306" text-anchor="middle" font-size="12" font-weight="400" fill="#7A5E5A">Commits</text>
+<rect class="drop-block" x="174" y="266" width="58" height="12" rx="3" fill="#F7C6BF" style="animation-delay:120ms"/>
+<rect class="drop-block" x="174" y="250" width="58" height="12" rx="3" fill="#F7C6BF" style="animation-delay:185ms"/>
+<text class="tower-num" x="203" y="238" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:330ms">3</text>
+<text x="203" y="306" text-anchor="middle" font-size="12" font-weight="400" fill="#7A5E5A">PRs</text>
+<rect class="drop-block" x="286" y="266" width="58" height="12" rx="3" fill="#F7C6BF" style="animation-delay:240ms"/>
+<text class="tower-num" x="315" y="254" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:385ms">0</text>
+<text x="315" y="306" text-anchor="middle" font-size="12" font-weight="400" fill="#7A5E5A">Issues</text>
+<rect class="drop-block" x="398" y="266" width="58" height="12" rx="3" fill="#F7C6BF" style="animation-delay:360ms"/>
+<text class="tower-num" x="427" y="254" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:505ms">0</text>
+<text x="427" y="306" text-anchor="middle" font-size="12" font-weight="400" fill="#7A5E5A">Stars</text>
+<rect class="drop-block" x="510" y="266" width="58" height="12" rx="3" fill="#F7C6BF" style="animation-delay:480ms"/>
+<rect class="drop-block" x="510" y="250" width="58" height="12" rx="3" fill="#F7C6BF" style="animation-delay:545ms"/>
+<rect class="drop-block" x="510" y="234" width="58" height="12" rx="3" fill="#F7C6BF" style="animation-delay:610ms"/>
+<text class="tower-num" x="539" y="222" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:755ms">11</text>
+<text x="539" y="306" text-anchor="middle" font-size="12" font-weight="400" fill="#7A5E5A">Repos</text>
+  
+</svg>
