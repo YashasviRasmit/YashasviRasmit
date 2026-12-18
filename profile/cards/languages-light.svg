@@ -144,8 +144,8 @@ text {
 <rect class="lang-sq" x="108" y="252" width="18" height="18" rx="3" fill="#9A0B10" style="animation-delay:1328ms"/>
 <rect class="lang-sq" x="130" y="252" width="18" height="18" rx="3" fill="#9A0B10" style="animation-delay:1344ms"/>
 <rect class="lang-sq" x="152" y="252" width="18" height="18" rx="3" fill="#9A0B10" style="animation-delay:1360ms"/>
-<rect class="lang-sq" x="174" y="252" width="18" height="18" rx="3" fill="#9A0B10" style="animation-delay:1376ms"/>
-<rect class="lang-sq" x="196" y="252" width="18" height="18" rx="3" fill="#9A0B10" style="animation-delay:1392ms"/>
+<rect class="lang-sq" x="174" y="252" width="18" height="18" rx="3" fill="#E1141A" style="animation-delay:1376ms"/>
+<rect class="lang-sq" x="196" y="252" width="18" height="18" rx="3" fill="#E1141A" style="animation-delay:1392ms"/>
 <rect class="lang-sq" x="218" y="252" width="18" height="18" rx="3" fill="#E1141A" style="animation-delay:1408ms"/>
 <rect class="lang-sq" x="240" y="252" width="18" height="18" rx="3" fill="#E1141A" style="animation-delay:1424ms"/>
 <rect class="lang-sq" x="42" y="274" width="18" height="18" rx="3" fill="#E1141A" style="animation-delay:1440ms"/>
@@ -162,14 +162,14 @@ text {
         <g class="legend-row" style="animation-delay:200ms">
           <rect x="308" y="82" width="14" height="14" rx="3" fill="#9A0B10"/>
           <text x="334" y="94" font-size="14" font-weight="700" fill="#1E0B0C">HTML</text>
-          <text x="584" y="94" text-anchor="end" font-size="14" font-weight="400" fill="#7A5E5A">88%</text>
+          <text x="584" y="94" text-anchor="end" font-size="14" font-weight="400" fill="#7A5E5A">86%</text>
         </g>
       
 
         <g class="legend-row" style="animation-delay:350ms">
           <rect x="308" y="124" width="14" height="14" rx="3" fill="#E1141A"/>
           <text x="334" y="136" font-size="14" font-weight="700" fill="#1E0B0C">JavaScript</text>
-          <text x="584" y="136" text-anchor="end" font-size="14" font-weight="400" fill="#7A5E5A">6%</text>
+          <text x="584" y="136" text-anchor="end" font-size="14" font-weight="400" fill="#7A5E5A">8%</text>
         </g>
       
 
