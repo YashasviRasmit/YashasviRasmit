@@ -63,7 +63,7 @@ text {
 <rect class="drop-block" x="62" y="218" width="58" height="12" rx="3" fill="#F08A80" style="animation-delay:195ms"/>
 <rect class="drop-block" x="62" y="202" width="58" height="12" rx="3" fill="#F08A80" style="animation-delay:260ms"/>
 <rect class="drop-block" x="62" y="186" width="58" height="12" rx="3" fill="#F08A80" style="animation-delay:325ms"/>
-<text class="tower-num" x="91" y="174" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:470ms">90</text>
+<text class="tower-num" x="91" y="174" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:470ms">91</text>
 <text x="91" y="306" text-anchor="middle" font-size="12" font-weight="400" fill="#7A5E5A">Commits</text>
 <rect class="drop-block" x="174" y="266" width="58" height="12" rx="3" fill="#F7C6BF" style="animation-delay:120ms"/>
 <rect class="drop-block" x="174" y="250" width="58" height="12" rx="3" fill="#F7C6BF" style="animation-delay:185ms"/>
